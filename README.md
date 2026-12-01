@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://i.ibb.co/58q7GkX/slider-1-900x280.jpg" />
+<img src="https://i.ibb.co/Y4XJMdhX/pexels-paras-4218883.jpg" />
 </p>
 
 <p align="center">
